@@ -95,10 +95,10 @@ public class Main {
         // --- Задача 4: Кредитный отдел — есть ли просрочка (хотя бы один отрицательный остаток) ---
         int[] inputArray4 = {1000, -200, 500, 300, 400}; // есть просрочка
 
-        boolean hasOverdue = false;
+        boolean hasOverdue = true;
         for (int balance : inputArray4) {
             if (balance < 0) {
-                hasOverdue = true;
+                hasOverdue = false;
                 break;
             }
         }
